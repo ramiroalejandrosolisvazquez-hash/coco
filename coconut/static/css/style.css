@@ -1,0 +1,50 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #25e603;
+}
+
+.contenedor {
+    width: 300px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #ffffff;
+}
+
+h1 {
+    text-align: center;
+}
+
+input {
+    width: 100%;
+    margin-top: 7px;
+}
+
+.boton-formulario {
+    width: 100%;
+    background-color: #197a86;
+    color: #ffffff;
+    padding: 8px;
+    margin-top: 7px;
+    border: none;
+}
+
+.par {
+    color: #25e603;
+    text-align: center;
+}
+
+.impar {
+    color: #ff0000;
+    text-align: center;
+}
+
+.error {
+    color: #e48d00;
+    text-align: center;
+}
+
+.volver {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+}

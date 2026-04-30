@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Resultado</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    </head>
+    <body>
+
+        <div class="contenedor">
+
+            <h1>Resultado</h1>
+
+            {% if resultado == True %}
+                <p class="par"> Es un número par</p>
+
+            {% elif resultado == False %}
+                <p class="impar"> No es un número par</p>
+
+            {% else %}
+                <p class="error"> Ingresa un número válido</p>
+            {% endif %}
+
+            <a href="{{ url_for('index') }}" class="volver">Volver</a>
+
+        </div>
+
+    </body>
+</html>
